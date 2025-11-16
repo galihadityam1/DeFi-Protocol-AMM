@@ -8,9 +8,9 @@ import {SimpleDEX} from "../src/SimpleDEX.sol";
 
 contract AddLiquidity is Script {
     // Existing contract addresses on Lisk Sepolia (Latest Deployment)
-    address constant CAMP_ADDRESS = 0x58cCF6ffF745C97Be8CA1ef1cE39346cb90d3ff7;
-    address constant USDC_ADDRESS = 0x0Eb09fF73E7c574263a635bb60eaa73dB155Ee69;
-    address constant DEX_ADDRESS = 0x56C3e0D38cbdFce27CC870F2dbaD0428f082E973;
+    address constant CAMP_ADDRESS = 0x9acd651713841Ea54eb52BF8FdFF1aD71fFa0E8D;
+    address constant USDC_ADDRESS = 0x07eA7fA04AedEEd8888E70b7683b24e5E5482Fe1;
+    address constant DEX_ADDRESS = 0xEE65aAD923C1fCb7CE2ED587bc9A803c153F5EF1;
 
     // Liquidity amounts
     uint256 constant CAMP_AMOUNT = 1000 * 10**18;  // 1,000 CAMP
