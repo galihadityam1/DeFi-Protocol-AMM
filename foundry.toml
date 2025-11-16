@@ -16,7 +16,7 @@ remappings = [
 
 # Lisk Sepolia configuration
 [rpc_endpoints]
-lisk_sepolia = "https://rpc.sepolia-api.lisk.com"
+lisk_sepolia = "https://rpc.sepolia-api.lisk.com/88cc92d3a2b24bce9b2fec40bedba840"
 
 [etherscan]
 lisk_sepolia = { key = "${BLOCKSCOUT_API_KEY}", url = "https://sepolia-blockscout.lisk.com/api" }
